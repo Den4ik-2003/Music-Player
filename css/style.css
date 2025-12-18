@@ -1,0 +1,318 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.sectionOne {
+  width: 100%;
+  background: linear-gradient(
+    223deg,
+    rgba(0, 0, 0, 1) 30%,
+    rgba(101, 101, 101, 1) 100%
+  );
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style-type: none;
+}
+
+.logo {
+  width: 50px;
+}
+
+.logoText {
+  margin-left: 10px;
+  color: #1ed760;
+  font-size: 25px;
+  margin-right: 100px;
+}
+
+.fl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fle {
+  display: flex;
+  align-items: center;
+}
+
+.navList {
+  padding: 20px 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.imagePlay {
+  width: 50px;
+}
+
+.search {
+  width: 200px;
+  height: 25px;
+  padding-left: 5px;
+  outline: 0;
+  border-radius: 5px;
+  margin-right: 25px;
+  border: 2px solid #1ed760;
+}
+
+.buttonSubscription {
+  height: 45px;
+  width: 150px;
+  color: #1ed760;
+  background-color: inherit;
+  border-radius: 60px;
+  font-size: 16px;
+  border: 2px solid #1ed760;
+  transition: 1s;
+}
+
+.buttonSubscription:hover {
+  box-shadow: -4px 6px 42px 0px #1ed760;
+  cursor: pointer;
+}
+
+.textList {
+  font-size: 24px;
+  margin-left: 50px;
+  color: grey;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.5s;
+}
+
+.textList:hover {
+  color: #ffffff;
+}
+
+.container {
+  margin: 75px 50px 0 50px;
+  padding-bottom: 100px;
+}
+
+.textListHover:hover {
+  color: #1ed760;
+  text-shadow: 2px 2px 6px #1ed760;
+}
+
+.textListFirst {
+  margin-left: 0;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contentLeft {
+  width: 50%;
+}
+
+.contentRight {
+  width: 50%;
+}
+
+.like,
+.play {
+    margin-right: 10px;
+}
+
+.play {
+    width: 30px;
+}
+
+.like:hover,
+.play:hover {
+    cursor: pointer;
+}
+
+h1 {
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+.musicFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.numberMusic {
+  width: 30px;
+  font-size: 20px;
+  color: darkgrey;
+  margin-right: 20px;
+}
+
+.w200 {
+  width: 250px;
+}
+
+.musicImage {
+  width: 70px;
+  height: 70px;
+}
+
+.musicName {
+  margin-left: 20px;
+}
+
+.musicName p {
+  color: darkgrey;
+  font-size: 20px;
+}
+
+.musicName p:last-child {
+  margin-top: 5px;
+}
+
+.musicLength {
+  font-size: 20px;
+  color: darkgrey;
+  margin-right: 20px;
+}
+
+.musicImageAdd {
+  width: 30px;
+  height: 30px;
+  margin-right: 15px;
+}
+
+.ml20 {
+  margin-left: 20px;
+}
+
+.musicImageAdd:hover {
+  cursor: pointer;
+}
+
+.performersCards {
+  width: 350px;
+  margin: 20px;
+}
+
+.performersImage {
+  width: 100%;
+}
+
+.performersCards p {
+  color: #ffffff;
+  font-size: 20px;
+  margin: 5px 0;
+}
+
+.performersCards:hover {
+  cursor: pointer;
+}
+
+.player {
+  width: 100%;
+  height: 120px;
+  background-color: black;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  border-top: 2px solid #1ed760;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.playerImage {
+  background: url(/image/f1.jpg);
+  background-size: cover;
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+  border: 1px solid #1ed760;
+  margin-left: 50px;
+  margin-top: 10px;
+}
+
+#nameEdit,
+#nameEdit2 {
+    color: #ffffff;
+}
+
+#nameEdit {
+  color: #1ed760;
+}
+
+#nameEdit2 {
+  font-size: 18px;
+}
+
+.playerName {
+    margin-left: 20px;
+}
+
+.playerName p {
+    font-size: 22px;
+}
+
+.playerName p:last-child {
+    margin-top: 10px;
+}
+
+.musicLengthContent {
+  color: white;
+  font-size: 25px;
+  margin-left: 20px;
+}
+
+#musicLengthContent {
+  display: flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 14px;
+  background: linear-gradient(90deg, #1ed760, #00bcd4, #9c27b0 );
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  outline: none;
+  transition: background 0.3s ease-in-out;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #fff;
+  border: 3px solid #1ed760;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.2); 
+}
+
+input[type=range]::-moz-range-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px #1ed760;
+}
+

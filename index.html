@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Den4ikFy</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="./image/logo.png">
+  </head>
+  <body>
+    <div id="player">
+      <div class="fl">
+        <div id="playerImage"></div>
+        <div class="playerName w200">
+          <p id="nameEdit"></p>
+          <p id="nameEdit2"></p>
+        </div>
+        <div id="musPlayer"></div>
+        <div id="musicLengthContent">
+          <p id="musicTextLength1"></p>
+          <p id="musicTextLength2"></p>
+          <p id="musicTextLength3"></p>
+        </div>
+        <div id="volumeContainer"></div>
+        <div id="musPlayerVolume"></div>
+      </div>
+    </div>
+
+    <section class="sectionOne">
+      <ul class="navList">
+        <li>
+          <ul class="fl">
+            <li class="fl">
+              <img class="logo" src="./image/logo.png" alt="Logo" />
+              <p class="logoText">Den4ikFy</p>
+            </li>
+            <li>
+              <ul class="fl">
+                <li>
+                  <a class="textList" href="#">Головна</a>
+                </li>
+                <li>
+                  <a class="textList" href="#"> Плейлист </a>
+                </li>
+                <li>
+                  <a class="textList" href="#"> Завантажити </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="audio">
+          <input class="search" type="text" placeholder="Search" />
+          <input
+            class="buttonSubscription"
+            type="button"
+            value="Subscription"
+          />
+        </li>
+      </ul>
+
+      <div class="container">
+        <ul class="fle">
+          <li>
+            <a class="textList textListFirst textListHover" href="#">
+              Моя музика
+            </a>
+          </li>
+          <li>
+            <a class="textList textListHover" href="#"> Найпопулярніші </a>
+          </li>
+          <li>
+            <a class="textList textListHover" href="#"> Нові Альбоми </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="content container">
+        <div class="contentLeft">
+          <h1>Топ 10 українських хітів в 2024</h1>
+
+          <div class="musicList">
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/100лиця – Троянди.mp3" id="player1">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">1</p>
+                <img class="musicImage" src="./image/f1.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>100лиця</p>
+                  <p>Троянди</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength1"></p>
+                <img
+                  class="play"
+                  id="play1"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like1"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/ALEKSEEV – Як ти там.mp3" id="player2">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">2</p>
+                <img class="musicImage" src="./image/f2.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>ALEKSEEV</p>
+                  <p>Як ти там</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength2"></p>
+                <img
+                  class="play"
+                  id="play2"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like2"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/KALUSH, Skofka – Файна.mp3" id="player3">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">3</p>
+                <img class="musicImage" src="./image/f3.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>KALUSH, Skofka</p>
+                  <p>Файна</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength3"></p>
+                <img
+                  class="play"
+                  id="play3"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like3"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/KAZKA – СВЯТА.mp3" id="player4">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">4</p>
+                <img class="musicImage" src="./image/f4.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>KAZKA</p>
+                  <p>Свята</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength4"></p>
+                <img
+                  class="play"
+                  id="play4"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like4"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/Kristonko – Хочу повірити.mp3" id="player5">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">5</p>
+                <img class="musicImage" src="./image/f5.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>Kristonko</p>
+                  <p>Хочу повірити</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength5"></p>
+                <img
+                  class="play"
+                  id="play5"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like5"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/Mirami – Сексуальна.mp3" id="player6">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">6</p>
+                <img class="musicImage" src="./image/f6.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>Mirami</p>
+                  <p>Сексуальна</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength6"></p>
+                <img
+                  class="play"
+                  id="play6"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like6"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio
+                  src="./music/Parfeniuk – Провела екскурсію.mp3"
+                  id="player7"
+                >
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">7</p>
+                <img class="musicImage" src="./image/f7.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>Parfeniuk</p>
+                  <p>Провела екскурсію</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength7"></p>
+                <img
+                  class="play"
+                  id="play7"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like7"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio
+                  src="./music/Tricky Nicki, Freaky Siren – OK.mp3"
+                  id="player8"
+                >
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">8</p>
+                <img class="musicImage" src="./image/f8.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>Tricky Nicki, Freaky Siren</p>
+                  <p>OK</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength8"></p>
+                <img
+                  class="play"
+                  id="play8"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like8"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio
+                  src="./music/Артём Пивоваров – Дежавю UA VERSION.mp3"
+                  id="player9"
+                >
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">9</p>
+                <img class="musicImage" src="./image/f9.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>Артем Пивоваров</p>
+                  <p>Дежавю UA VERSION</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength9"></p>
+                <img
+                  class="play"
+                  id="play9"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like9"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+
+            <div class="musicFlex">
+              <div class="fl">
+                <audio src="./music/Ірина Федишин – Долоньки.mp3" id="player10">
+                  <p>Браузер не підтримує відтворення аудіо-записів!</p>
+                </audio>
+                <p class="numberMusic">10</p>
+                <img class="musicImage" src="./image/f10.jpg" alt="Photo" />
+                <div class="musicName">
+                  <p>Ірина Федишин</p>
+                  <p>Долоньки</p>
+                </div>
+              </div>
+
+              <div class="fl">
+                <p class="musicLength" id="musicLength10"></p>
+                <img
+                  class="play"
+                  id="play10"
+                  src="./icons/play.svg"
+                  alt="Play"
+                />
+                <img
+                  class="like"
+                  id="like10"
+                  src="./icons/like.svg"
+                  alt="Like"
+                />
+                <img class="musicImageAdd" src="./icons/plus.svg" alt="Add" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contentRight">
+          <h1 class="ml20">Виконавці</h1>
+          <div class="fl">
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f11.jpg" alt="Image" />
+              <p>Верка Сердючка</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f12.jpg" alt="Image" />
+              <p>Надя Дорофеева</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f13.jpg" alt="Image" />
+              <p>Кузьма Скрябін</p>
+            </div>
+          </div>
+
+          <div class="fl">
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f14.jpg" alt="Image" />
+              <p>Оля Полякова</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f15.jpg" alt="Image" />
+              <p>Степан Гіга</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f16.jpg" alt="Image" />
+              <p>Тіна Кароль</p>
+            </div>
+          </div>
+
+          <div class="fl">
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f17.jpg" alt="Image" />
+              <p>Monatik</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f18.jpg" alt="Image" />
+              <p>Dzidzio</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f19.jpg" alt="Image" />
+              <p>ТIK</p>
+            </div>
+          </div>
+
+          <div class="fl">
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f20.jpg" alt="Image" />
+              <p>Роман Скорпіон</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f21.jpg" alt="Image" />
+              <p>Wellboy</p>
+            </div>
+
+            <div class="performersCards">
+              <img class="performersImage" src="./image/f22.jpg" alt="Image" />
+              <p>Христина Соловій</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
